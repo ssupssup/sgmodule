@@ -126,6 +126,8 @@ PREPEND_DIRECT,DOMAIN-SUFFIX,v2cross.com,DIRECT
 # 关键直连救场区：修复苹果中国定位 + 补齐开源 China_Domain 遗漏快递域名
 # ---------------------------------------------------
 PREPEND_DIRECT,DOMAIN,gs-loc-cn.apple.com,DIRECT
+PREPEND_DIRECT,DOMAIN-SUFFIX,gs-loc.apple.com,DIRECT
+PREPEND_DIRECT,DOMAIN-SUFFIX,gspe19-cn.ls-apple.com.akadns.net,DIRECT
 PREPEND_DIRECT,DOMAIN-SUFFIX,zto.com,DIRECT
 PREPEND_DIRECT,DOMAIN-SUFFIX,zto.cn,DIRECT
 PREPEND_DIRECT,DOMAIN-SUFFIX,yundaex.com,DIRECT
