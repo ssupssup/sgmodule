@@ -1,6 +1,6 @@
 #!name=custom apps adblock.sgmodule
-#!desc=最近更新: 2026-12-01 17:23:37 | Deep ad block & UI purification customized for user's installed apps.
-#!total=1285
+#!desc=最近更新: 2026-12-01 19:07:45 | Deep ad block & UI purification customized for user's installed apps.
+#!total=1292
 
 [Rule]
 # === LINE Notice Bar SafeFrame & Pubads PROXY Override (Top Priority) ===
@@ -107,6 +107,7 @@ DOMAIN,adsmind.gdtimg.com,REJECT
 DOMAIN,rtbasia.datahubtrack.com,REJECT
 DOMAIN-SUFFIX,zhangyuyidong.cn,REJECT
 DOMAIN-SUFFIX,vlion.cn,REJECT
+DOMAIN,s.union.360.cn,REJECT
 DOMAIN-SUFFIX,adwangmai.com,REJECT
 DOMAIN-SUFFIX,66mobi.com,REJECT
 DOMAIN,logrcv.yunxish.com,REJECT
@@ -116,10 +117,16 @@ DOMAIN-SUFFIX,tobidad.cn,REJECT
 DOMAIN-SUFFIX,chuxinhudong.com,REJECT
 DOMAIN-SUFFIX,appsflyersdk.com,REJECT
 DOMAIN-SUFFIX,appsflyer.com,REJECT
-DOMAIN-SUFFIX,analytics.pointdrive.linkedin.com,REJECT
-DOMAIN-SUFFIX,a1.firefoxchina.cn,REJECT
-DOMAIN-SUFFIX,ads.linkedin.com,REJECT
-DOMAIN-SUFFIX,outlookads.live.com,REJECT
+DOMAIN,ad.snssdk.com,REJECT-NO-DROP
+DOMAIN,rtlog.snssdk.com,REJECT-NO-DROP
+DOMAIN,mcs.snssdk.com,REJECT-NO-DROP
+DOMAIN,dm.snssdk.com,REJECT-NO-DROP
+DOMAIN,dcs.ipinyou.com,REJECT-NO-DROP
+DOMAIN,crashlytics.com,REJECT-NO-DROP
+DOMAIN,app-measurement.com,REJECT-NO-DROP
+DOMAIN,adjust.com,REJECT-NO-DROP
+DOMAIN,appsflyersdk.com,REJECT
+DOMAIN,app-analytics-services.com,REJECT
 # === Compiled App Rules ===
 DOMAIN,adstrategy.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,api.touch-moblie.com,REJECT
@@ -403,6 +410,7 @@ DOMAIN,ads.cup.com.cn,REJECT
 ^https?:\/\/m\.beacon\.sina\.com\.cn reject-200
 ^https?:\/\/apmplus\.volces\.com reject-dict
 ^https?:\/\/rtlog\d*-applog-hl\.amemv\.com reject-dict
+^https?:\/\/ucmp\.sf-express\.com\/proxy\/operation-platform\/info-flow-adver\/query$ reject-dict
 ^https?:\/\/api\.weibo\.cn\/\d\/statuses\/container_positive - reject-200
 ^https?:\/\/api\.weibo\.cn\/\d\/push\/info - reject-200
 ^https?:\/\/api\.weibo\.cn\/.*account\/recommend_interesttags - reject-dict
@@ -428,7 +436,6 @@ DOMAIN,ads.cup.com.cn,REJECT
 ^https?:\/\/(g-)?acs\.m\.goofish\.com\/gw\/mtop.*splash\.ads - reject-200
 ^https?:\/\/(g-)?acs\.m\.goofish\.com\/gw\/mtop.idle.ad.expose - reject-200
 ^https?:\/\/api\.blibee\.com\/cvsnotify-api\/cvs\/notify\/app\/banner\/v\d+$ - reject-200
-^https?:\/\/ucmp\.sf-express\.com\/proxy\/operation-platform\/info-flow-adver\/query$ - reject-200
 ^https?:\/\/dashi\.163\.com\/task-center-api\/fapi\/task - reject-dict
 ^https?:\/\/appconf\.mail\.163\.com\/mmad\/master\/get\.do - reject-200
 ^https?:\/\/appconf\.mail\.163\.com\/mailoperating\/mailmaster\/api\/operator\/get - reject-dict

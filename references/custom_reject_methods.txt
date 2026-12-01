@@ -153,7 +153,6 @@ als.baidu.com REJECT-DICT
 afd.baidu.com REJECT-DICT
 afdconf.baidu.com REJECT-DICT
 mobads-pre-config.cdn.bcebos.com REJECT-200
-googleads.g.doubleclick.net REJECT-DICT
 app-monitor-cn.doki.ren REJECT-DICT
 sdkquic.e.qq.com REJECT-200
 io-sm-log.tantanapp.com REJECT-DICT

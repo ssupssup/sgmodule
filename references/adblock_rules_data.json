@@ -832,6 +832,7 @@
     "DOMAIN-SUFFIX,ubixioe.com,REJECT-DICT",
     "DOMAIN-SUFFIX,zhangyuyidong.cn,REJECT",
     "DOMAIN-SUFFIX,vlion.cn,REJECT",
+    "DOMAIN,s.union.360.cn,REJECT",
     "DOMAIN-SUFFIX,adwangmai.com,REJECT",
     "DOMAIN-SUFFIX,66mobi.com,REJECT",
     "DOMAIN,logrcv.yunxish.com,REJECT",
@@ -1813,6 +1814,12 @@
       "pattern": "^https?:\\/\\/rtlog\\d*-applog-hl\\.amemv\\.com",
       "priority": 0,
       "app": "字节跳动"
+    },
+    {
+      "text": "^https?:\\/\\/ucmp\\.sf-express\\.com\\/proxy\\/operation-platform\\/info-flow-adver\\/query$ reject-dict",
+      "pattern": "^https?:\\/\\/ucmp\\.sf-express\\.com\\/proxy\\/operation-platform\\/info-flow-adver\\/query$",
+      "priority": 0,
+      "app": "通用广告SDK"
     }
   ]
 }
