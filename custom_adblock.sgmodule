@@ -1,6 +1,6 @@
 #!name=custom apps adblock.sgmodule
-#!desc=最近更新: 2026-12-01 19:24:22 | Deep ad block & UI purification customized for user's installed apps.
-#!total=1286
+#!desc=最近更新: 2026-12-02 11:15:48 | Deep ad block & UI purification customized for user's installed apps.
+#!total=1287
 
 [Rule]
 # === LINE Notice Bar SafeFrame & Pubads PROXY Override (Top Priority) ===
@@ -98,6 +98,7 @@ DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,REJECT
 DOMAIN,logman.dmall.com,REJECT
 DOMAIN,sc-sa-data.dmall.com,REJECT
 # === 2026-08-28 补充的高频漏网遥测与日志探针阻断 ===
+DOMAIN,lf-leads-fe-scm.bytecdn.com,REJECT
 DOMAIN,xlog.jd.com,REJECT
 DOMAIN,udataresys-log.nie.netease.com,REJECT
 DOMAIN,clientlogsf.music.163.com,REJECT
@@ -331,7 +332,7 @@ DOMAIN,ads.cup.com.cn,REJECT
 ^https?:\/\/gm\.mmstat\.com reject-dict
 ^https?:\/\/wgo\.mmstat\.com reject-dict
 ^https?:\/\/orange-dc\.alibaba\.com reject-dict
-^https?:\/\/bird\.cn-hangzhou\.log\.aliyuncs\.com reject-200
+^https?:\/\/bird\.cn-hangzhou\.log\.aliyuncs\.com reject-dict
 ^https?:\/\/traffic-click\.cn-zhangjiakou\.log\.aliyuncs\.com reject-dict
 ^https?:\/\/tangram\.e\.qq\.com reject-200
 ^https?:\/\/sdkreport\.e\.qq\.com reject-200

@@ -30,7 +30,7 @@ px.effirst.com REJECT-DICT
 klink.volceapplog.com REJECT-DICT
 toblog.volceapplog.com REJECT-DICT
 log-report.rtc.volcvideo.com REJECT-DICT
-lf-leads-fe-scm.bytecdn.com REJECT-200
+lf-leads-fe-scm.bytecdn.com REJECT
 
 # 字节穿山甲广告 SDK (假 HTTP 200 假响应防发热)
 ads5-normal-hj.zijieapi.com REJECT-200
@@ -40,6 +40,7 @@ stats.jpush.cn REJECT-DICT
 stats-ipv6.jpush.cn REJECT-DICT
 ali-stats.jpush.cn REJECT-DICT
 gd-stats.jpush.cn REJECT-DICT
+status-ipv6.jpush.cn REJECT-DICT
 
 # 友盟统计日志高频防发热 (升级为 REJECT-DICT 压制死循环)
 cnlogs.umeng.com REJECT-DICT
@@ -82,7 +83,6 @@ schedule-media.immomo.com REJECT-DICT
 sla-media.immomo.com REJECT-DICT
 
 # 美团 / 大众点评 前端监控与 Logan 日志 (升级为 REJECT-DICT 假空 JSON 防死循环重传)
-metrics-picture.d.meituan.net REJECT-200
 al-log.d.meituan.net REJECT-DICT
 data-sdk-uuid-log.d.meituan.net REJECT-DICT
 logan-rtl.dreport.meituan.net REJECT-DICT
