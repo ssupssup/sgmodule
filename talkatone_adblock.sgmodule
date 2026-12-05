@@ -1,8 +1,13 @@
 #!name=Talkatone.AdBlock.sgmodule
-#!desc=最近更新: 2026-12-04 04:33:19 | 自用 Talkatone 去广告模块。整合社区最新规则、自建静态规则与 AdMob, Unity, AppLovin, Amazon 拦截源.
-#!total=97
+#!desc=最近更新: 2026-12-05 10:27:41 | 自用 Talkatone 去广告模块。整合社区最新规则、自建静态规则与 AdMob, Unity, AppLovin, Amazon 拦截源.
+#!total=102
 
 [Rule]
+DOMAIN-SUFFIX,blueduckredapple.com,REJECT
+DOMAIN-SUFFIX,lazybumblebee.com,REJECT
+DOMAIN-SUFFIX,appgrowth.com,REJECT
+DOMAIN-SUFFIX,everestop.io,REJECT
+DOMAIN-SUFFIX,bidmachine.io,REJECT
 DOMAIN-SUFFIX,eqt-gc.rendering.sharethrough.com,REJECT
 DOMAIN-SUFFIX,sdkc.vervegroupinc.net,REJECT
 DOMAIN-SUFFIX,api.nextgen.verve.net,REJECT
