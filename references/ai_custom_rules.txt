@@ -37,3 +37,16 @@ DOMAIN-SUFFIX,poe.com,PROXY
 DOMAIN-SUFFIX,manus.im,PROXY
 DOMAIN-SUFFIX,manus.app,PROXY
 DOMAIN-SUFFIX,manus-api.im,PROXY
+
+# > Microsoft Copilot (双端对齐最小核心集)
+DOMAIN-SUFFIX,m365.cloud.microsoft,PROXY
+DOMAIN-SUFFIX,svc.cloud.microsoft,PROXY
+DOMAIN,config.edge.skype.com,PROXY
+DOMAIN,ecs.office.com,PROXY
+DOMAIN,graph.microsoft.com,PROXY
+DOMAIN,titles.prod.mos.microsoft.com,PROXY
+DOMAIN-SUFFIX,substrate.office.com,PROXY
+DOMAIN,login.microsoftonline.com,PROXY
+DOMAIN-SUFFIX,trouter.skype.com,PROXY
+DOMAIN,res.public.onecdn.static.microsoft,PROXY
+DOMAIN-SUFFIX,teams.microsoft.com,PROXY
