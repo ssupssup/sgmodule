@@ -1,6 +1,6 @@
 #!name=AI.sgmodule (Apple Intelligence/ChatGPT/Claude/Grok/Gemini/NotebookLM/Poe/Manus/Copilot)
-#!desc=最近更新: 2026-12-05 15:20:52 | 自用 AI 工具代理分流模块。针对平台: Apple Intelligence, ChatGPT, Claude, Grok, Gemini, NotebookLM, Poe, Manus, Copilot.
-#!total=284
+#!desc=最近更新: 2026-12-05 15:26:49 | 自用 AI 工具代理分流模块。针对平台: Apple Intelligence, ChatGPT, Claude, Grok, Gemini, NotebookLM, Poe, Manus, Copilot.
+#!total=292
 
 [Rule]
 # ------------------ 1. Apple Intelligence (走代理) ------------------
@@ -20,13 +20,16 @@ DOMAIN,mask-api.icloud.com,PROXY
 # 阻止 Private Relay 数据通道，避免其接管部分网络/DNS路径
 DOMAIN-SUFFIX,mask.icloud.com,REJECT
 DOMAIN-SUFFIX,mask-h2.icloud.com,REJECT
-# > Claude (Anthropic) 依赖的第三方服务/分析统计
-DOMAIN,cdn.usefathom.com,PROXY
+# > Claude (Anthropic) 依赖的第三方服务/分析统计与核心接入
+DOMAIN-SUFFIX,cdn.usefathom.com,PROXY
 DOMAIN,segment.io,PROXY
-DOMAIN,segment.com,PROXY
-DOMAIN,statsig.com,PROXY
-DOMAIN,statsigapi.net,PROXY
+DOMAIN-SUFFIX,segment.com,PROXY
+DOMAIN-SUFFIX,statsig.com,PROXY
+DOMAIN-SUFFIX,statsigapi.net,PROXY
 DOMAIN,o532071.ingest.sentry.io,PROXY
+DOMAIN,anthropic.com.cdn.cloudflare.net,PROXY
+DOMAIN,browser-intake-us5-datadoghq.com,PROXY
+IP-CIDR,160.79.104.0/21,PROXY,no-resolve
 # > Grok (xAI)
 DOMAIN-SUFFIX,grok.com,PROXY
 DOMAIN-SUFFIX,x.ai,PROXY
@@ -48,6 +51,10 @@ DOMAIN,login.microsoftonline.com,PROXY
 DOMAIN-SUFFIX,trouter.skype.com,PROXY
 DOMAIN,res.public.onecdn.static.microsoft,PROXY
 DOMAIN-SUFFIX,teams.microsoft.com,PROXY
+DOMAIN-KEYWORD,copilot,PROXY
+DOMAIN-SUFFIX,sydney.bing.com,PROXY
+DOMAIN-SUFFIX,bingapis.com,PROXY
+DOMAIN-SUFFIX,edge.microsoft.com,PROXY
 
 # ------------------ OpenAI (Compiled) ------------------
 DOMAIN,browser-intake-datadoghq.com,PROXY
@@ -86,6 +93,7 @@ IP-CIDR,24.199.123.28/32,PROXY
 IP-CIDR,64.23.132.171/32,PROXY
 
 # ------------------ Claude (Compiled) ------------------
+DOMAIN,cdn.usefathom.com,PROXY
 DOMAIN-SUFFIX,anthropic.com,PROXY
 DOMAIN-SUFFIX,claude.ai,PROXY
 
