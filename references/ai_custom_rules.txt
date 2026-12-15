@@ -1,9 +1,11 @@
 # ------------------ 1. Apple Intelligence (走代理) ------------------
 DOMAIN,guzzoni.apple.com,PROXY
+DOMAIN-SUFFIX,api-siri-prod.apple.com,PROXY
 DOMAIN-SUFFIX,smoot.apple.com,PROXY
 DOMAIN-SUFFIX,apple-relay.apple.com,PROXY
 DOMAIN-SUFFIX,apple-relay.cloudflare.com,PROXY
 DOMAIN-SUFFIX,apple-relay.fastly-edge.com,PROXY
+DOMAIN-SUFFIX,apple-relay.akamaized.net,PROXY
 DOMAIN,gspe1-ssl.ls.apple.com,PROXY
 DOMAIN,cp4.cloudflare.com,PROXY
 DOMAIN-SUFFIX,encrypted-tbn0.gstatic.com,PROXY
