@@ -68,7 +68,7 @@ PREPEND_PROXY,DOMAIN-SUFFIX,bybdc6.com,PROXY
 # 次序说明：高频单点核心 API 与大流量 CDN 秒判直连 (享用最快哈希匹配)
 # ---------------------------------------------------
 PREPEND_DIRECT,DEST-PORT,123,DIRECT
-# gateway.icloud.com 已移交 ai.sgmodule 走 PROXY (防 Apple 照片延伸报错)
+PREPEND_DIRECT,DOMAIN,gateway.icloud.com,DIRECT
 PREPEND_DIRECT,DOMAIN-SUFFIX,zihexin.net,DIRECT
 PREPEND_DIRECT,DOMAIN-SUFFIX,contacts.icloud.com,DIRECT
 PREPEND_DIRECT,DOMAIN-SUFFIX,caldav.icloud.com,DIRECT

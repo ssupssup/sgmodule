@@ -1,6 +1,6 @@
 #!name=AI.sgmodule (Apple Intelligence/ChatGPT/Claude/Grok/Gemini/NotebookLM/Poe/Manus/Copilot)
-#!desc=最近更新: 2026-12-16 14:14:48 | 自用 AI 工具代理分流模块。针对平台: Apple Intelligence, ChatGPT, Claude, Grok, Gemini, NotebookLM, Poe, Manus, Copilot.
-#!total=301
+#!desc=最近更新: 2026-12-16 14:29:32 | 自用 AI 工具代理分流模块。针对平台: Apple Intelligence, ChatGPT, Claude, Grok, Gemini, NotebookLM, Poe, Manus, Copilot.
+#!total=300
 
 [Rule]
 # ------------------ 1. Apple Intelligence (走代理) ------------------
@@ -18,7 +18,6 @@ DOMAIN-SUFFIX,encrypted-tbn1.gstatic.com,PROXY
 DOMAIN-SUFFIX,encrypted-tbn2.gstatic.com,PROXY
 DOMAIN-SUFFIX,encrypted-tbn3.gstatic.com,PROXY
 DOMAIN,mask-api.icloud.com,PROXY
-DOMAIN,gateway.icloud.com,PROXY
 # ------------------ 2. 限制 Private Relay ------------------
 # 阻止 Private Relay 数据通道，避免其接管部分网络/DNS路径
 DOMAIN-SUFFIX,mask.icloud.com,REJECT
