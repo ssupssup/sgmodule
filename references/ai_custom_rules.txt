@@ -2,6 +2,11 @@
 DOMAIN,guzzoni.apple.com,PROXY
 DOMAIN-SUFFIX,api-siri-prod.apple.com,PROXY
 DOMAIN-SUFFIX,smoot.apple.com,PROXY
+# 强制 Apple PCC 中继 1ms 降级回 TCP 443，复刻 iStoreOS 禁 QUIC 防节点 UDP 黑洞
+AND,((PROTOCOL,UDP),(DST-PORT,443),(DOMAIN-SUFFIX,apple-relay.apple.com)),REJECT-NO-DROP
+AND,((PROTOCOL,UDP),(DST-PORT,443),(DOMAIN-SUFFIX,apple-relay.cloudflare.com)),REJECT-NO-DROP
+AND,((PROTOCOL,UDP),(DST-PORT,443),(DOMAIN-SUFFIX,apple-relay.fastly-edge.com)),REJECT-NO-DROP
+AND,((PROTOCOL,UDP),(DST-PORT,443),(DOMAIN-SUFFIX,apple-relay.akamaized.net)),REJECT-NO-DROP
 DOMAIN-SUFFIX,apple-relay.apple.com,PROXY
 DOMAIN-SUFFIX,apple-relay.cloudflare.com,PROXY
 DOMAIN-SUFFIX,apple-relay.fastly-edge.com,PROXY
