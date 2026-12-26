@@ -1,6 +1,6 @@
 #!name=AI.sgmodule (Apple Intelligence/ChatGPT/Claude/Grok/Gemini/NotebookLM/Poe/Manus/Copilot)
-#!desc=最近更新: 2026-12-25 08:17:55 | 自用 AI 工具代理分流模块。针对平台: Apple Intelligence, ChatGPT, Claude, Grok, Gemini, NotebookLM, Poe, Manus, Copilot.
-#!total=315
+#!desc=最近更新: 2026-12-26 08:04:56 | 自用 AI 工具代理分流模块。针对平台: Apple Intelligence, ChatGPT, Claude, Grok, Gemini, NotebookLM, Poe, Manus, Copilot.
+#!total=318
 
 [Rule]
 # ------------------ 1. Apple Intelligence (走代理) ------------------
@@ -133,12 +133,11 @@ DOMAIN-KEYWORD,openaicom-api,PROXY
 
 # ------------------ MetaCubeX_AI (Compiled) ------------------
 DOMAIN-SUFFIX,agentclientprotocol.com,PROXY
+DOMAIN-SUFFIX,ai.dev,PROXY
+DOMAIN-SUFFIX,ai.google.dev,PROXY
 DOMAIN-SUFFIX,ai.meta.com,PROXY
 DOMAIN-SUFFIX,ai.studio,PROXY
-DOMAIN-SUFFIX,aicode.googleapis.com,PROXY
-DOMAIN-SUFFIX,aida.googleapis.com,PROXY
 DOMAIN-SUFFIX,aidemos.meta.com,PROXY
-DOMAIN-SUFFIX,aisandbox-pa.googleapis.com,PROXY
 DOMAIN-SUFFIX,ant.dev,PROXY
 DOMAIN-SUFFIX,anthropic.team,PROXY
 DOMAIN-SUFFIX,antigravity-unleash.goog,PROXY
@@ -212,11 +211,9 @@ DOMAIN-SUFFIX,envatousercontent.com,PROXY
 DOMAIN-SUFFIX,flow.google,PROXY
 DOMAIN-SUFFIX,g.ai,PROXY
 DOMAIN-SUFFIX,gateway.ai.cloudflare.com,PROXY
-DOMAIN-SUFFIX,geller-pa.googleapis.com,PROXY
 DOMAIN-SUFFIX,gemini.google,PROXY
 DOMAIN-SUFFIX,gemini.gstatic.com,PROXY
 DOMAIN-SUFFIX,gemma.ai,PROXY
-DOMAIN-SUFFIX,generativelanguage.googleapis.com,PROXY
 DOMAIN-SUFFIX,githubcopilot.com,PROXY
 DOMAIN-SUFFIX,grazie.ai,PROXY
 DOMAIN-SUFFIX,grazie.aws.intellij.net,PROXY
@@ -234,7 +231,6 @@ DOMAIN-SUFFIX,kimi.ai,PROXY
 DOMAIN-SUFFIX,kiro.dev,PROXY
 DOMAIN-SUFFIX,kling.ai,PROXY
 DOMAIN-SUFFIX,labs.google,PROXY
-DOMAIN-SUFFIX,labstailwind.pa.googleapis.com,PROXY
 DOMAIN-SUFFIX,langchain.com,PROXY
 DOMAIN-SUFFIX,liveperson.net,PROXY
 DOMAIN-SUFFIX,llama.com,PROXY
@@ -284,7 +280,6 @@ DOMAIN-SUFFIX,qoder.com,PROXY
 DOMAIN-SUFFIX,qwen.ai,PROXY
 DOMAIN-SUFFIX,qwen.com,PROXY
 DOMAIN-SUFFIX,qwenlm.ai,PROXY
-DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com,PROXY
 DOMAIN-SUFFIX,searchgpt.com,PROXY
 DOMAIN-SUFFIX,sider.ai,PROXY
 DOMAIN-SUFFIX,sora.com,PROXY
@@ -309,6 +304,9 @@ DOMAIN-SUFFIX,windsurf.com,PROXY
 DOMAIN-SUFFIX,youmind.ai,PROXY
 DOMAIN-SUFFIX,youmind.com,PROXY
 DOMAIN-SUFFIX,youmind.site,PROXY
+DOMAIN,aicode.googleapis.com,PROXY
+DOMAIN,aida.googleapis.com,PROXY
+DOMAIN,aisandbox-pa.googleapis.com,PROXY
 DOMAIN,antigravity-pa.googleapis.com,PROXY
 DOMAIN,antigravity.googleapis.com,PROXY
 DOMAIN,antigravity.static.usercontent.goog,PROXY
@@ -321,7 +319,10 @@ DOMAIN,copilot-telemetry.githubusercontent.com,PROXY
 DOMAIN,copilot-workspace.githubnext.com,PROXY
 DOMAIN,copilotprodattachments.blob.core.windows.net,PROXY
 DOMAIN,daily-cloudcode-pa.googleapis.com,PROXY
+DOMAIN,geller-pa.googleapis.com,PROXY
+DOMAIN,generativelanguage.googleapis.com,PROXY
 DOMAIN,http-intake.logs.us5.datadoghq.com,PROXY
+DOMAIN,labstailwind.pa.googleapis.com,PROXY
 DOMAIN,notebooklm-pa.googleapis.com,PROXY
 DOMAIN,notebooklm.googleapis.com,PROXY
 DOMAIN,o1158394.ingest.us.sentry.io,PROXY
@@ -335,5 +336,7 @@ DOMAIN,openaiassets.blob.core.windows.net,PROXY
 DOMAIN,openaicom.imgix.net,PROXY
 DOMAIN,ppl-ai-file-upload.s3.amazonaws.com,PROXY
 DOMAIN,pplx-res.cloudinary.com,PROXY
+DOMAIN,proactivebackend-pa.googleapis.com,PROXY
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com,PROXY
+DOMAIN,robinfrontend-pa.googleapis.com,PROXY
 DOMAIN,servd-anthropic-website.b-cdn.net,PROXY
