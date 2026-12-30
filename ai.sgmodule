@@ -1,6 +1,6 @@
 #!name=AI.sgmodule (Apple Intelligence/ChatGPT/Claude/Grok/Gemini/NotebookLM/Poe/Manus/Copilot)
-#!desc=最近更新: 2026-12-29 10:59:25 | 自用 AI 工具代理分流模块。针对平台: Apple Intelligence, ChatGPT, Claude, Grok, Gemini, NotebookLM, Poe, Manus, Copilot.
-#!total=318
+#!desc=最近更新: 2026-12-30 09:21:01 | 自用 AI 工具代理分流模块。针对平台: Apple Intelligence, ChatGPT, Claude, Grok, Gemini, NotebookLM, Poe, Manus, Copilot.
+#!total=319
 
 [Rule]
 # ------------------ 1. Apple Intelligence (走代理) ------------------
@@ -340,3 +340,4 @@ DOMAIN,proactivebackend-pa.googleapis.com,PROXY
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com,PROXY
 DOMAIN,robinfrontend-pa.googleapis.com,PROXY
 DOMAIN,servd-anthropic-website.b-cdn.net,PROXY
+DOMAIN,stitch.googleapis.com,PROXY
