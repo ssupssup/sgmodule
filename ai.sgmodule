@@ -1,6 +1,6 @@
 #!name=AI.sgmodule (Apple Intelligence/ChatGPT/Claude/Grok/Gemini/NotebookLM/Poe/Manus/Copilot)
-#!desc=最近更新: 2026-12-31 09:04:36 | 自用 AI 工具代理分流模块。针对平台: Apple Intelligence, ChatGPT, Claude, Grok, Gemini, NotebookLM, Poe, Manus, Copilot.
-#!total=320
+#!desc=最近更新: 2027-01-01 09:25:29 | 自用 AI 工具代理分流模块。针对平台: Apple Intelligence, ChatGPT, Claude, Grok, Gemini, NotebookLM, Poe, Manus, Copilot.
+#!total=321
 
 [Rule]
 # ------------------ 1. Apple Intelligence (走代理) ------------------
@@ -302,6 +302,7 @@ DOMAIN-SUFFIX,v0.dev,PROXY
 DOMAIN-SUFFIX,vibes.ai,PROXY
 DOMAIN-SUFFIX,windsurf.build,PROXY
 DOMAIN-SUFFIX,windsurf.com,PROXY
+DOMAIN-SUFFIX,workbuddy.ai,PROXY
 DOMAIN-SUFFIX,youmind.ai,PROXY
 DOMAIN-SUFFIX,youmind.com,PROXY
 DOMAIN-SUFFIX,youmind.site,PROXY
